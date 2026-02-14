@@ -1,7 +1,17 @@
 import { GenerateBtn } from "@/components/GenerateBtn";
 import { SelectorsContainer } from "@/components/SelectorsContainer";
+import { Metadata } from "next";
 import Image from "next/image";
 import styles from "./page.module.css";
+
+export const metadata: Metadata = {
+  title: "Comic CSS Generator – Create Your Own Web Dev Conspiracy",
+  description:
+    "Build hilarious web development conspiracy comics with our CSS generator. Choose characters, pick scenarios, and generate shareable comic panels in seconds.",
+  alternates: {
+    canonical: "/",
+  },
+};
 
 export default function Home() {
   return (
