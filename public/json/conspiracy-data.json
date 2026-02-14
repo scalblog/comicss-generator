@@ -1,0 +1,78 @@
+{
+  "selectorGroups": [
+    {
+      "id": "month",
+      "label": "Your Birth Month",
+      "emoji": "📅",
+      "placeholder": "-- Pick a month --",
+      "options": [
+        { "value": "HTML", "text": "January" },
+        { "value": "CSS", "text": "February" },
+        { "value": "JavaScript", "text": "March" },
+        { "value": "ReactJS", "text": "April" },
+        { "value": "Vercel", "text": "May" },
+        { "value": "TailwindCSS", "text": "June" },
+        { "value": "WordPress", "text": "July" },
+        { "value": "Chrome", "text": "August" },
+        { "value": "Safari", "text": "September" },
+        { "value": "Firefox", "text": "October" },
+        { "value": "The W3C", "text": "November" },
+        { "value": "The Internet", "text": "December" }
+      ]
+    },
+    {
+      "id": "color",
+      "label": "Favorite Color",
+      "emoji": "🎨",
+      "placeholder": "-- Pick a color --",
+      "options": [
+        { "value": "is being rewritten in a basement by", "text": "Red" },
+        { "value": "was invented to distract us from", "text": "Orange" },
+        { "value": "is part of a covert project led by", "text": "Yellow" },
+        { "value": "exists to hide the truth about", "text": "Green" },
+        { "value": "is just a front for", "text": "Blue" },
+        { "value": "was a failed experiment by", "text": "Indigo" },
+        { "value": "secretly dreams of being", "text": "Violet" },
+        { "value": "whispers bad advice inspired by", "text": "White" },
+        { "value": "is secretly under the control of", "text": "Gray" },
+        { "value": "is slowly being replaced by", "text": "Black" },
+        { "value": "is running outdated dependencies from", "text": "Brown" },
+        { "value": "is propaganda created by", "text": "Pink" }
+      ]
+    },
+    {
+      "id": "initial",
+      "label": "First Initial",
+      "emoji": "👤",
+      "placeholder": "-- Pick your initial --",
+      "options": [
+        { "value": "three raccoons in a trenchcoat", "text": "A" },
+        { "value": "three raccoons in a trenchcoat", "text": "B" },
+        { "value": "a time traveler stuck in Internet Explorer 6", "text": "C" },
+        { "value": "a time traveler stuck in Internet Explorer 6", "text": "D" },
+        { "value": "the necromancer of Netscape Navigator", "text": "E" },
+        { "value": "the necromancer of Netscape Navigator", "text": "F" },
+        { "value": "the \"new IE\"", "text": "G" },
+        { "value": "the \"new IE\"", "text": "H" },
+        { "value": "the CSS Working Group's secret branch", "text": "I" },
+        { "value": "the CSS Working Group's secret branch", "text": "J" },
+        { "value": "jQuery", "text": "K" },
+        { "value": "jQuery", "text": "L" },
+        { "value": "that voice that tells you to use !important", "text": "M" },
+        { "value": "that voice that tells you to use !important", "text": "N" },
+        { "value": "the ghosts of deprecated HTML tags", "text": "O" },
+        { "value": "the ghosts of deprecated HTML tags", "text": "P" },
+        { "value": "a secret group of Stack Overflow moderators", "text": "Q" },
+        { "value": "a secret group of Stack Overflow moderators", "text": "R" },
+        { "value": "a dev who claims \"it's working on my machine!\"", "text": "S" },
+        { "value": "a dev who claims \"it's working on my machine!\"", "text": "T" },
+        { "value": "an AI trained in W3Schools articles", "text": "U" },
+        { "value": "an AI trained in W3Schools articles", "text": "V" },
+        { "value": "an AI trained in W3Schools articles", "text": "W" },
+        { "value": "a sentient <marquee> tag", "text": "X" },
+        { "value": "a sentient <marquee> tag", "text": "Y" },
+        { "value": "a sentient <marquee> tag", "text": "Z" }
+      ]
+    }
+  ]
+}

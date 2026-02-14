@@ -1,0 +1,1 @@
+export { GenerateBtn } from "./GenerateBtn";

@@ -1,0 +1,14 @@
+.generate-btn {
+  font-family: 'Bangers', cursive, system-ui, sans-serif;
+  font-size: clamp(1.3rem, 3vw, 1.6rem);
+  letter-spacing: 0.05em;
+  padding: 0.75rem 2.5rem;
+  background: var(--accent);
+  color: #fff;
+  border: 3px solid var(--ink);
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 var(--ink);
+  transition: all 0.1s ease;
+  margin-bottom: 2rem;
+}
